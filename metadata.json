@@ -1,0 +1,6 @@
+{
+  "name": "Riddle Master Nigeria",
+  "description": "An interactive, intelligent riddle game that generates personalized riddles based on age, interests, and knowledge level, with a rich Nigerian-themed flavor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
